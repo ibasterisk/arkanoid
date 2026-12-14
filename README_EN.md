@@ -1,11 +1,17 @@
 # 🧱 iBasterisk RETRO ARKANOID
 
-[🇸🇰 Slovenčina](README.md) | 🇬🇧 **English**
+[![Slovenčina](images/sk.png)](README.md) | [![English](images/en.png)](README_EN.md)
 
 A retro arcade brick-breaker game built with HTML5 Canvas,
 JavaScript and CSS.
 
 🎮 **Play online:** https://arkanoid.ibasterisk.eu
+
+**[HTTP · 3088](http://127.0.0.1:3088)** · [`static/js/game.js`](static/js/game.js) · [`docker-compose.yml`](docker-compose.yml)
+
+Select Start and press Space to launch the ball. Move the paddle with the arrow keys.
+
+![🧱 iBasterisk RETRO ARKANOID](images/preview.jpg)
 
 ## Features
 
@@ -72,6 +78,19 @@ with a valid TLS certificate, such as Let's Encrypt.
 ## Technologies
 
 HTML5 Canvas, JavaScript, CSS3, Docker, Nginx.
+
+## 🔄 Check and update
+
+From the project directory, check the current status and save local changes before pulling updates.
+
+```bash
+docker compose config -q
+docker compose ps
+git status
+git pull --ff-only origin main
+docker compose up -d --build
+docker compose logs --tail=30
+```
 
 ## Author
 

@@ -1,6 +1,6 @@
 .env
-!.env.example
 .env.*
+!.env.example
 *.log
 *.bak
 *.bak-*

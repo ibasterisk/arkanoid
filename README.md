@@ -1,10 +1,16 @@
 # 🧱 iBasterisk RETRO ARKANOID
 
-🇸🇰 **Slovenčina** | [🇬🇧 English](README_EN.md)
+[![Slovenčina](images/sk.png)](README.md) | [![English](images/en.png)](README_EN.md)
 
 Retro arkádová hra v HTML5 Canvas, JavaScripte a CSS.
 
 🎮 **Hraj online:** https://arkanoid.ibasterisk.eu
+
+**[HTTP · 3088](http://127.0.0.1:3088)** · [`static/js/game.js`](static/js/game.js) · [`docker-compose.yml`](docker-compose.yml)
+
+Klikni na Štart a medzerníkom vypusti loptičku. Šípkami pohybuj plošinkou.
+
+![🧱 iBasterisk RETRO ARKANOID](images/preview.jpg)
 
 ## Funkcie
 - 8 herných úrovní
@@ -68,6 +74,19 @@ s platným TLS certifikátom, napríklad Let's Encrypt.
 ## Technológie
 
 HTML5 Canvas, JavaScript, CSS3, Docker, Nginx.
+
+## 🔄 Kontrola a aktualizácia
+
+V adresári projektu skontroluj stav a ulož prípadné lokálne úpravy pred stiahnutím zmien.
+
+```bash
+docker compose config -q
+docker compose ps
+git status
+git pull --ff-only origin main
+docker compose up -d --build
+docker compose logs --tail=30
+```
 
 ## Autor
 
