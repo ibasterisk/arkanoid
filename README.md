@@ -4,11 +4,11 @@
 
 Retro arkádová hra v HTML5 Canvas, JavaScripte a CSS.
 
-🎮 **Hraj online:** https://arkanoid.ibasterisk.eu
+🎮 **Hrajte online:** https://arkanoid.ibasterisk.eu
 
 **[HTTP · 3088](http://127.0.0.1:3088)** · [`static/js/game.js`](static/js/game.js) · [`docker-compose.yml`](docker-compose.yml)
 
-Klikni na Štart a medzerníkom vypusti loptičku. Šípkami pohybuj plošinkou.
+Kliknite na Štart a medzerníkom vypustite loptičku. Šípkami pohybujte plošinkou.
 
 ![🧱 iBasterisk RETRO ARKANOID](images/preview.jpg)
 
@@ -24,17 +24,17 @@ Klikni na Štart a medzerníkom vypusti loptičku. Šípkami pohybuj plošinkou.
 
 Vyžaduje Docker Engine a Docker Compose.
 
-1. Naklonuj repozitár: `git clone https://github.com/ibasterisk/arkanoid.git`
-2. Prejdi do adresára: `cd arkanoid`
-3. Vytvor konfiguráciu: `cp .env.example .env`
-4. Spusti hru: `docker compose up -d --build`
-5. Otvor: http://localhost:3088
+1. Naklonujte repozitár: `git clone https://github.com/ibasterisk/arkanoid.git`
+2. Prejdite do adresára: `cd arkanoid`
+3. Vytvorte konfiguráciu: `cp .env.example .env`
+4. Spustite hru: `docker compose up -d --build`
+5. Otvorte: http://localhost:3088
 
 ## Konfigurácia
 
-Port nastavíš v súbore `.env` pomocou `ARKANOID_PORT=3088`.
+Port nastavíte v súbore `.env` pomocou `ARKANOID_PORT=3088`.
 
-Po zmene konfigurácie spusti `docker compose up -d`.
+Po zmene konfigurácie spustite `docker compose up -d`.
 
 ## Ovládanie
 
@@ -55,8 +55,8 @@ Pri použití klávesnice sa plošinka nevracia pod kurzor.
 - `nginx.conf`: konfigurácia webservera
 - `docker-compose.yml`: Docker konfigurácia
 
-Po úprave spusti `docker compose up -d --build`.
-V prehliadači obnov stránku pomocou Ctrl + F5.
+Po úprave spustite `docker compose up -d --build`.
+V prehliadači obnovte stránku pomocou Ctrl + F5.
 
 ## Docker príkazy
 
@@ -68,7 +68,7 @@ V prehliadači obnov stránku pomocou Ctrl + F5.
 
 ## HTTPS
 
-Pre verejné nasadenie použi reverzný proxy server
+Pre verejné nasadenie použite reverzný proxy server
 s platným TLS certifikátom, napríklad Let's Encrypt.
 
 ## Technológie
@@ -77,7 +77,7 @@ HTML5 Canvas, JavaScript, CSS3, Docker, Nginx.
 
 ## 🔄 Kontrola a aktualizácia
 
-V adresári projektu skontroluj stav a ulož prípadné lokálne úpravy pred stiahnutím zmien.
+V adresári projektu skontrolujte stav a uložte prípadné lokálne úpravy pred stiahnutím zmien.
 
 ```bash
 docker compose config -q
